@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindanao | Museo de Filipino</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <button id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <a class="logo" href="index.html">Museo de Filipino</a>
+    <nav class="topnav">
+    <a href="luzon.html">Luzon</a>
+    <a href="visayas.html">Visayas</a>
+    <a href="mindanao.html" aria-current="page">Mindanao</a>
+    </nav>
+  </header>
+  <nav id="drawer">
+    <a href="index.html">Home</a>
+    <a href="luzon.html">Luzon</a>
+    <a href="visayas.html">Visayas</a>
+    <a href="mindanao.html" aria-current="page">Mindanao</a>
+    <a href="history.html">History</a>
+    <a href="collection.html">Collection</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div id="overlay"></div>
+  <main>
+    <h1>Mindanao</h1>
+    <p class="lead">Heritage of the south, ancient and living.</p>
+    <div id="tabs"></div>
+    <h2 id="catTitle"></h2>
+    <section class="grid" id="hall" data-region="mindanao"></section>
+  </main>
+  <dialog id="modal">
+    <button id="closeModal" aria-label="Close">&times;</button>
+    <div id="modalBody"></div>
+  </dialog>
+  <footer>Museo de Filipino · Web Tech 1 Final Project</footer>
+  <script src="js/data.js"></script>
+  <script src="js/data-luzon.js"></script>
+  <script src="js/data-visayas.js"></script>
+  <script src="js/data-mindanao.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
