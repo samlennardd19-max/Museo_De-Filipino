@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Philippine artworks and cultural heritage from Luzon, Visayas, and Mindanao.">
   <title>Collection | Museo de Filipino</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header>
     <button id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
     <a class="logo" href="index.html">Museo de Filipino</a>
+
     <nav class="topnav">
-    <a href="luzon.html">Luzon</a>
-    <a href="visayas.html">Visayas</a>
-    <a href="mindanao.html">Mindanao</a>
+      <a href="luzon.html">Luzon</a>
+      <a href="visayas.html">Visayas</a>
+      <a href="mindanao.html">Mindanao</a>
     </nav>
   </header>
-  <nav id="drawer">
+
+  <nav id="drawer" aria-hidden="true">
     <a href="index.html">Home</a>
     <a href="luzon.html">Luzon</a>
     <a href="visayas.html">Visayas</a>
@@ -25,23 +29,82 @@
     <a href="collection.html" aria-current="page">Collection</a>
     <a href="about.html">About</a>
   </nav>
-  <div id="overlay"></div>
+
+  <div id="overlay" aria-hidden="true"></div>
+
   <main>
-    <h1>Collection</h1>
-    <div class="tools">
-      <input id="search" type="search" placeholder="Search title, artist, or place" aria-label="Search">
-      <select id="region" aria-label="Region"><option value="">All regions</option><option value="luzon">Luzon</option><option value="visayas">Visayas</option><option value="mindanao">Mindanao</option></select>
-      <select id="cat" aria-label="Category"><option value="">All categories</option></select>
-      <label><input id="onlyFavs" type="checkbox"> Favorites only</label>
-    </div>
-    <p class="muted" id="count"></p>
-    <section class="grid" id="all"></section>
+    <section>
+      <span class="tag">THE DIGITAL MUSEUM</span>
+      <h1>Our Collection</h1>
+
+      <p class="lead">
+        Explore the artistic and cultural heritage of the Philippines
+        through selected works from Luzon, Visayas, and Mindanao.
+      </p>
+
+      <p class="muted">
+        Discover paintings, sculptures, historical artifacts,
+        historical photographs, documents and manuscripts,
+        and prints and illustration.
+      </p>
+    </section>
+
+    <section aria-labelledby="browseHeading">
+      <h2 id="browseHeading" style="margin-top:32px;color:var(--gold)">
+        Explore the Collection
+      </h2>
+
+      <p class="muted">
+        Search for an artwork or narrow the collection using the filters.
+      </p>
+
+      <div class="tools">
+        <input
+          id="search"
+          type="search"
+          placeholder="Search title, artist, or place..."
+          aria-label="Search artworks"
+        >
+
+        <select id="region" aria-label="Filter by region">
+          <option value="">All regions</option>
+          <option value="luzon">Luzon</option>
+          <option value="visayas">Visayas</option>
+          <option value="mindanao">Mindanao</option>
+        </select>
+
+        <select id="cat" aria-label="Filter by category">
+          <option value="">All categories</option>
+        </select>
+
+        <label>
+          <input id="onlyFavs" type="checkbox">
+          Favorites only
+        </label>
+      </div>
+
+      <p class="muted" id="count" aria-live="polite">
+        Loading collection...
+      </p>
+
+      <section
+        class="grid"
+        id="all"
+        aria-label="Artwork collection"
+        aria-live="polite"
+      ></section>
+    </section>
   </main>
-  <dialog id="modal">
+
+  <dialog id="modal" aria-label="Artwork details">
     <button id="closeModal" aria-label="Close">&times;</button>
     <div id="modalBody"></div>
   </dialog>
-  <footer>Museo de Filipino · Web Tech 1 Final Project</footer>
+
+  <footer>
+    Museo de Filipino · Web Tech 1 Final Project
+  </footer>
+
   <script src="js/data.js"></script>
   <script src="js/data-luzon.js"></script>
   <script src="js/data-visayas.js"></script>

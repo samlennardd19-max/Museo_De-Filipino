@@ -1,22 +1,29 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Museo de Filipino</title>
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Explore Philippine art, cultural heritage, and history through Museo de Filipino, a digital museum.">
+  <title>Museo de Filipino | A Digital Museum</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
   <header>
-    <button id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <button id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
     <a class="logo" href="index.html">Museo de Filipino</a>
-    <nav class="topnav">
-    <a href="luzon.html">Luzon</a>
-    <a href="visayas.html">Visayas</a>
-    <a href="mindanao.html">Mindanao</a>
+
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="luzon.html">Luzon</a>
+      <a href="visayas.html">Visayas</a>
+      <a href="mindanao.html">Mindanao</a>
     </nav>
   </header>
-  <nav id="drawer">
+
+  <nav id="drawer" aria-label="Site navigation">
     <a href="index.html" aria-current="page">Home</a>
     <a href="luzon.html">Luzon</a>
     <a href="visayas.html">Visayas</a>
@@ -25,33 +32,198 @@
     <a href="collection.html">Collection</a>
     <a href="about.html">About</a>
   </nav>
+
   <div id="overlay"></div>
+
   <main>
-    <section class="slider">
+
+    <!-- HERO SLIDESHOW -->
+    <section class="slider" aria-label="Featured Philippine artworks">
       <div id="slider"></div>
-      <button class="arrow" id="prev" aria-label="Previous">&#8249;</button>
-      <button class="arrow" id="next" aria-label="Next">&#8250;</button>
-      <div id="dots"></div>
+
+      <button class="arrow" id="prev" aria-label="Previous artwork">&#8249;</button>
+      <button class="arrow" id="next" aria-label="Next artwork">&#8250;</button>
+
+      <div id="dots" aria-label="Slideshow navigation"></div>
     </section>
-    <h1 style="margin-top:40px">Choose your island</h1>
-    <p class="lead">Art, gold, and history from across the Philippines, in one museum.</p>
-    <section class="regions">
-      <a class="region" href="luzon.html"><h2>Luzon</h2><p>Masterpieces and ancient records</p><span class="count" data-region="luzon"></span></a>
-      <a class="region" href="visayas.html"><h2>Visayas</h2><p>Gold, faith, and carved stone</p><span class="count" data-region="visayas"></span></a>
-      <a class="region" href="mindanao.html"><h2>Mindanao</h2><p>Boats, weaves, and legends</p><span class="count" data-region="mindanao"></span></a>
+
+    <!-- INTRODUCTION -->
+    <section class="home-intro">
+      <span class="tag">A DIGITAL MUSEUM OF THE PHILIPPINES</span>
+      <h1>Discover the Art and Heritage of the Filipino People</h1>
+
+      <p class="lead">
+        Journey through centuries of Filipino creativity, history, and cultural
+        identity. Explore remarkable artworks, historical treasures, and
+        traditions from across the Philippine archipelago.
+      </p>
+
+      <a class="btn" href="collection.html">Explore the Collection</a>
     </section>
-    <h1 style="margin-top:40px">Browse by category</h1>
-    <div id="catLinks"></div>
+
+    <!-- RESPONSIVE DEVICE PREVIEW -->
+    <section class="device-preview-launcher" id="devicePreviewLauncher"
+             aria-labelledby="devicePreviewHeading">
+
+      <div class="device-preview-copy">
+        <span class="tag">RESPONSIVE EXPERIENCE</span>
+        <h2 id="devicePreviewHeading">Explore on Every Device</h2>
+        <p class="lead">
+          Preview Museo de Filipino across desktop, tablet, and mobile
+          screen sizes.
+        </p>
+      </div>
+
+      <div class="device-launcher-actions" role="group"
+           aria-label="Choose a device preview">
+
+        <button class="device-launcher-button"
+                type="button"
+                data-open-preview="desktop"
+                aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <path d="M8 21h8M12 17v4"/>
+          </svg>
+          <span>Desktop</span>
+        </button>
+
+        <button class="device-launcher-button"
+                type="button"
+                data-open-preview="tablet"
+                aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="2" width="16" height="20" rx="2"/>
+            <path d="M11 18h2"/>
+          </svg>
+          <span>Tablet</span>
+        </button>
+
+        <button class="device-launcher-button"
+                type="button"
+                data-open-preview="phone"
+                aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="2" width="12" height="20" rx="2"/>
+            <path d="M11 18h2"/>
+          </svg>
+          <span>Phone</span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- REGIONS -->
+    <section class="home-regions">
+      <span class="tag">EXPLORE THE ARCHIPELAGO</span>
+      <h2>Discover the Three Regions</h2>
+
+      <p class="lead">
+        Each region holds a distinct story, shaped by its people, traditions,
+        and artistic heritage.
+      </p>
+
+      <div class="regions">
+        <a class="region" href="luzon.html">
+          <span class="tag">NORTHERN PHILIPPINES</span>
+          <h2>Luzon</h2>
+          <p>Discover artistic masterpieces, ancient records, and cultural heritage.</p>
+          <span class="count" data-region="luzon"></span>
+        </a>
+
+        <a class="region" href="visayas.html">
+          <span class="tag">CENTRAL PHILIPPINES</span>
+          <h2>Visayas</h2>
+          <p>Explore historical treasures, religious art, and island traditions.</p>
+          <span class="count" data-region="visayas"></span>
+        </a>
+
+        <a class="region" href="mindanao.html">
+          <span class="tag">SOUTHERN PHILIPPINES</span>
+          <h2>Mindanao</h2>
+          <p>Experience diverse cultural expressions, textiles, and heritage.</p>
+          <span class="count" data-region="mindanao"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="home-categories">
+      <span class="tag">EXPLORE BY ART FORM</span>
+      <h2>Browse the Collection</h2>
+
+      <p class="lead">
+        Discover different forms of Filipino artistic expression and
+        historical documentation.
+      </p>
+
+      <div id="catLinks"></div>
+    </section>
+
+    <!-- HISTORY FEATURE -->
+    <section class="home-history">
+      <span class="tag">BEYOND THE ARTWORKS</span>
+      <h2>Every Treasure Tells a Story</h2>
+
+      <p class="lead">
+        Discover the important events, people, and cultural milestones
+        that helped shape the Philippines.
+      </p>
+
+      <a class="btn" href="history.html">Explore Philippine History</a>
+    </section>
+
   </main>
+
+  <!-- ARTWORK DETAILS -->
   <dialog id="modal">
-    <button id="closeModal" aria-label="Close">&times;</button>
+    <button id="closeModal" aria-label="Close dialog">&times;</button>
     <div id="modalBody"></div>
   </dialog>
-  <footer>Museo de Filipino · Web Tech 1 Final Project</footer>
+
+  <!-- RESPONSIVE DEVICE PREVIEW WINDOW -->
+<dialog id="devicePreview" class="device-preview-dialog"
+        aria-labelledby="devicePreviewTitle">
+
+  <div class="device-preview-header">
+    <div>
+      <span class="tag">RESPONSIVE VIEWER</span>
+      <h2 id="devicePreviewTitle">Museo de Filipino Preview</h2>
+      <p id="devicePreviewStatus" class="muted">Desktop · 1366 × 900</p>
+    </div>
+
+    <button id="closeDevicePreview"
+            type="button"
+            aria-label="Close device preview">
+      &times;
+    </button>
+  </div>
+
+  <div class="device-preview-stage" id="previewStage">
+    <div class="device-preview-frame" id="previewFrame">
+      <iframe id="previewIframe"
+              title="Responsive preview of Museo de Filipino"
+              loading="lazy"></iframe>
+    </div>
+  </div>
+
+</dialog>
+
+  <footer>
+    Museo de Filipino · Web Tech 1 Final Project
+  </footer>
+
   <script src="js/data.js"></script>
   <script src="js/data-luzon.js"></script>
   <script src="js/data-visayas.js"></script>
   <script src="js/data-mindanao.js"></script>
   <script src="js/main.js"></script>
+
 </body>
 </html>

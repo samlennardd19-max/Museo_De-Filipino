@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Museo de Filipino, a digital gallery showcasing Philippine art, culture, and history.">
   <title>About | Museo de Filipino</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header>
     <button id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
     <a class="logo" href="index.html">Museo de Filipino</a>
+
     <nav class="topnav">
-    <a href="luzon.html">Luzon</a>
-    <a href="visayas.html">Visayas</a>
-    <a href="mindanao.html">Mindanao</a>
+      <a href="luzon.html">Luzon</a>
+      <a href="visayas.html">Visayas</a>
+      <a href="mindanao.html">Mindanao</a>
     </nav>
   </header>
-  <nav id="drawer">
+
+  <nav id="drawer" aria-hidden="true">
     <a href="index.html">Home</a>
     <a href="luzon.html">Luzon</a>
     <a href="visayas.html">Visayas</a>
@@ -25,17 +29,206 @@
     <a href="collection.html">Collection</a>
     <a href="about.html" aria-current="page">About</a>
   </nav>
-  <div id="overlay"></div>
+
+  <div id="overlay" aria-hidden="true"></div>
+
   <main>
-    <h1>About</h1>
-    <p class="lead">Museo de Filipino is a digital museum of famous Philippine art and history, arranged by Luzon, Visayas, and Mindanao.</p>
-    <p class="lead">This is a student project and is not connected to any museum. Pictures without a local file come from Wikipedia; open "Read more" on an artwork for the source.</p>
+    <!-- INTRODUCTION -->
+    <section>
+      <span class="tag">OUR STORY</span>
+      <h1>About Museo de Filipino</h1>
+
+      <p class="lead">
+        A digital journey through the art, culture, and history of the Philippines.
+      </p>
+
+      <p style="margin-top:18px; max-width:75ch;">
+        Museo de Filipino is a student-developed digital museum that brings
+        selected Philippine artworks and historical collections into one
+        accessible online space. It allows visitors to explore cultural
+        works from different regions without needing to visit physical
+        museum locations.
+      </p>
+    </section>
+
+    <!-- PURPOSE -->
+    <section style="margin-top:48px;">
+      <h2 style="color:var(--gold);">Our Purpose</h2>
+
+      <p style="margin-top:12px; max-width:75ch;">
+        The project aims to promote appreciation of Filipino creativity,
+        heritage, and identity through a simple and interactive website.
+        By organizing artworks and historical materials into regional
+        collections, visitors can discover the stories and traditions
+        that make Philippine culture diverse.
+      </p>
+    </section>
+
+    <!-- REGIONS -->
+    <section style="margin-top:48px;">
+      <h2 style="color:var(--gold);">Explore the Three Regions</h2>
+
+      <p class="lead">
+        Discover selected cultural works from across the Philippine archipelago.
+      </p>
+
+      <div class="regions">
+        <a class="region" href="luzon.html">
+          <h2>Luzon</h2>
+          <p>Explore paintings, historical records, monuments, and other
+             works representing the northern Philippines.</p>
+          <span class="count">Explore Luzon →</span>
+        </a>
+
+        <a class="region" href="visayas.html">
+          <h2>Visayas</h2>
+          <p>Discover the region's artistic traditions, historical objects,
+             and cultural heritage.</p>
+          <span class="count">Explore Visayas →</span>
+        </a>
+
+        <a class="region" href="mindanao.html">
+          <h2>Mindanao</h2>
+          <p>Discover the artistic expressions and cultural heritage of
+             Mindanao's diverse communities.</p>
+          <span class="count">Explore Mindanao →</span>
+        </a>
+      </div>
+    </section>
+
+        <!-- CATEGORIES -->
+    <section style="margin-top:48px;">
+      <h2 style="color:var(--gold);">Six Collection Categories</h2>
+
+      <p class="lead">
+        The digital gallery organizes its selected works into six categories.
+        Select a category to explore its collection.
+      </p>
+
+      <div class="chips">
+        <a class="chip" href="collection.html#painting">Paintings</a>
+        <a class="chip" href="collection.html#sculpture">Sculptures</a>
+        <a class="chip" href="collection.html#artifact">Historical Artifacts</a>
+        <a class="chip" href="collection.html#photo">Historical Photographs</a>
+        <a class="chip" href="collection.html#document">Documents &amp; Manuscripts</a>
+        <a class="chip" href="collection.html#print">Prints &amp; Illustration</a>
+      </div>
+    </section>
+
+        <!-- FEATURES -->
+    <section class="about-section">
+      <h2 style="color:var(--gold);">Website Features</h2>
+
+      <p class="lead">
+        Designed to make exploring Philippine art and history simple and engaging.
+      </p>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Digital Gallery</h3>
+          <p>Browse selected Philippine artworks through organized regional collections.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>Search &amp; Filters</h3>
+          <p>Discover artworks using keywords, regions, and collection categories.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Artwork Details</h3>
+          <p>Learn about each artwork's creator, background, and cultural significance.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">04</span>
+          <h3>Favorites</h3>
+          <p>Keep selected artworks saved in the visitor's browser.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">05</span>
+          <h3>Historical Timeline</h3>
+          <p>Explore important events connected to Philippine art and history.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">06</span>
+          <h3>Responsive Navigation</h3>
+          <p>Access the gallery through layouts designed for different screen sizes.</p>
+        </article>
+      </div>
+    </section>
+
+        <!-- TECHNOLOGIES -->
+    <section class="about-section">
+      <h2 style="color:var(--gold);">Technologies Used</h2>
+
+      <p class="lead">
+        Built using fundamental web technologies and browser capabilities.
+      </p>
+
+      <div class="technology-list">
+        <div class="technology-item">
+          <span class="technology-name">HTML5</span>
+          <p>Provides the structure and content of the website.</p>
+        </div>
+
+        <div class="technology-item">
+          <span class="technology-name">CSS3</span>
+          <p>Controls the visual design, layout, and responsive presentation.</p>
+        </div>
+
+        <div class="technology-item">
+          <span class="technology-name">JavaScript</span>
+          <p>Powers navigation, search, filters, artwork details, and interactive features.</p>
+        </div>
+
+        <div class="technology-item">
+          <span class="technology-name">Local Storage</span>
+          <p>Stores visitors' favorite artworks in their browser.</p>
+        </div>
+
+        <div class="technology-item">
+          <span class="technology-name">Responsive Web Design</span>
+          <p>Helps the gallery adapt to desktop, tablet, and mobile screens.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMAGE SOURCES -->
+    <section style="margin-top:48px;">
+      <h2 style="color:var(--gold);">Image Sources &amp; Acknowledgment</h2>
+
+      <p style="margin-top:12px; max-width:75ch;">
+        Artwork images and historical references are gathered from
+        publicly accessible online sources, including cultural institutions,
+        museum collections, archives, and other published materials.
+        The respective artists, photographers, institutions, and copyright
+        holders retain ownership of their original materials.
+      </p>
+
+      <p style="margin-top:12px; max-width:75ch;">
+        Museo de Filipino is an independent educational project created
+        for Web Technology 1. It is not an official museum and is not
+        affiliated with the National Museum of the Philippines or any
+        other museum institution.
+      </p>
+    </section>
+
   </main>
+
   <dialog id="modal">
     <button id="closeModal" aria-label="Close">&times;</button>
     <div id="modalBody"></div>
   </dialog>
-  <footer>Museo de Filipino · Web Tech 1 Final Project</footer>
+
+  <footer>
+    Museo de Filipino · Web Tech 1 Final Project
+  </footer>
+
   <script src="js/data.js"></script>
   <script src="js/data-luzon.js"></script>
   <script src="js/data-visayas.js"></script>

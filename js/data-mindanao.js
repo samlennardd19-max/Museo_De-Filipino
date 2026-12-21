@@ -1,53 +1,134 @@
+
 addArt("mindanao", [
-// ---- Paintings
-["painting","kiukok-fishermen","Fishermen Series","Ang Kiukok","20th century","Various collections","Ang Kiukok","Angular, cubist-style paintings of fishermen at work.","Kiukok, born in Davao City, became a National Artist. A Mindanews feature said he “painted rage into form.”"],
-["painting","kiukok-crucifixion","Crucifixion Series","Ang Kiukok","20th century","Various collections","Ang Kiukok","Sharp, angular paintings of the crucified Christ.","They show the emotional force of his expressionist style."],
-["painting","lullabyes","Lullabyes","Kublai Millan","","Davao City National High School","Kublai Millan","Murals that represent peace, painted on school walls in Davao City.","They are among Millan’s most iconic works."],
-["painting","probinsaya","Probinsaya","Kublai Millan","","Collections across the Philippines","Kublai Millan","His largest painting series, about life and scenes of the provinces.","Millan makes Mindanao the main subject of his art."],
-["painting","soil-painting","Talaandig Soil Painting","Datu Waway Saway and Talaandig artists","","Lantapan, Bukidnon","","Paintings made from natural soils of different colors instead of paint.","Kublai Millan supported the growth of this art form with Datu Waway Saway."],
-// ---- Sculptures
-["sculpture","nativity-vatican","Nativity Scene at St. Peter’s Square","Kublai Millan","2010","Vatican City","Kublai Millan","A life-size nativity scene made for St. Peter’s Square.","Millan was the first non-Italian artist to be given this commission."],
-["sculpture","durian-monument","Durian Monument","Kublai Millan","","Davao City airport","Kublai Millan","A giant durian sculpture outside Francisco Bangoy International Airport.","It welcomes visitors with Davao’s best-known fruit."],
-["sculpture","kampilan-monument","Kampilan Monument","Kublai Millan","","Sultan Kudarat, Maguindanao del Norte","Kublai Millan","A monument of the kampilan, the long sword of Mindanao.","It stands for the courage and heritage of the region."],
-["sculpture","tears-from-heaven","Tears from Heaven Monument","Kublai Millan","","Marawi","Kublai Millan","A monument made from repurposed roofs recovered from the Ground Zero area of Marawi.","It turns the ruins of war into a symbol of hope."],
-["sculpture","carabao-monument","Carabao Monuments","Kublai Millan","","Davao City and Tagum City","Kublai Millan","Carabao sculptures made from recycled hospital beds from the Southern Philippines Medical Center.","They show how art can reuse old materials."],
-["sculpture","imao-okir","Okir and Sarimanok Sculptures","Abdulmari Imao","","Various collections","Abdulmari Imao","Sculptures that use okir, sarimanok, and naga designs, and Arabic calligraphy of the name of Allah.","Imao, from Sulu, mixed Islamic faith and Mindanao designs in modern sculpture."],
-// ---- Historical artifacts
-["artifact","agusan-image","Golden Image of Agusan","Pre-colonial goldsmiths","About 10th–13th century (estimates vary)","Field Museum, Chicago (found in Agusan)","Agusan image","A solid gold seated figure, found in Agusan in 1917 after a storm.","It shows Hindu-Buddhist influence in early Mindanao. It is held outside the country, and there have been calls for its return."],
-["artifact","balangay","Butuan Balangay Boats","Ancient boat builders","Dated from about the 4th to the 13th century","National Museum, Butuan","Balangay","Remains of wooden plank boats found in Butuan.","They show how skilled early Filipinos were at sea travel. They are a National Cultural Treasure (1987)."],
-["artifact","butuan-crucible","Butuan Crucible","Ancient metalworkers","","National Museum of Anthropology, Manila","","A clay vessel used in metalworking, found in Butuan.","It is a National Cultural Treasure (2010) and shows early metal craft."],
-["artifact","maitum-jars","Maitum Anthropomorphic Jars","Ancient potters of Sarangani","About 2,000 years old","National Museum, Manila (found in Maitum)","Maitum anthropomorphic pottery","Burial jars with lids shaped like human heads, each with its own expression.","They give a rare look at burial beliefs in Mindanao’s past."],
-["artifact","relief-map","Relief Map of Mindanao","José Rizal","1890s","Dapitan, Zamboanga del Norte","Relief Map of Mindanao","A large map of Mindanao built of earth and stones by Rizal during his exile in Dapitan.","It is a National Cultural Treasure (2005)."],
-["artifact","surigao-treasure","Surigao Treasure","Pre-colonial goldsmiths","Pre-colonial period","Ayala Museum, Makati (exhibited)","","A group of gold objects from Surigao.","It shows the skill of early Mindanao goldsmiths."],
-// ---- Historical photographs
-["photo","bud-dajo","Battle of Bud Dajo","American soldiers and photographers","March 1906","Jolo, Sulu","Battle of Bud Dajo","Photographs from the attack by US forces on Moro defenders in a crater on Jolo.","They drew strong criticism in the United States and remain a painful memory."],
-["photo","kiram","Sultan Jamalul Kiram II","Photographers of the time","Early 1900s","Sulu","Jamalul Kiram II","Photographs of the Sultan of Sulu with American officials.","They show the Sultanate during the change from Spanish to American rule."],
-["photo","rizal-dapitan","Rizal in Dapitan","Photographers of the time","1892–1896","Dapitan, Zamboanga del Norte","Dapitan","Photographs of José Rizal during his exile, when he built a school, a water system, and a relief map.","They show Rizal as teacher, doctor, and builder."],
-["photo","davao-1941","Japanese Landing at Davao","War photographers","December 20, 1941","Davao","","Photographs of Japanese forces landing at Davao early in World War II.","They mark the start of the war in Mindanao."],
-["photo","zamboanga-2013","Zamboanga Siege","Photojournalists","September 2013","Zamboanga City","Zamboanga City crisis","Photos of the weeks-long fighting between a group of rebels and government forces, which displaced thousands.","They record a recent crisis in the city."],
-["photo","marawi-2017","Battle of Marawi","Photojournalists","May–October 2017","Marawi City","Battle of Marawi","Photos of the destroyed city center after five months of fighting.","They show the human cost of the battle and the effort to rebuild."],
-// ---- Documents & manuscripts
-["document","maradika","Maradika Qur’an of Bayang","Maranao scribes","","National Museum of Anthropology, Manila (from Lanao del Sur)","","A handwritten copy of the Qur’an from Bayang, Lanao del Sur.","It is a National Cultural Treasure (2015)."],
-["document","butuan-paleograph","Butuan Paleograph","Early Butuan scribes","","National Museum of Anthropology, Manila","","An old inscription found in Butuan.","It is a National Cultural Treasure (2010) and points to early writing in Mindanao."],
-["document","darangen","Darangen","Maranao singers","Living tradition","Lake Lanao, Lanao del Sur","","A long Maranao epic that is sung, with many stories of heroes and love.","It is recognized as intangible cultural heritage."],
-["document","tarsila","Tarsila of Sulu","Sulu scribes","","Sulu","","Genealogies that trace the descent of the datus and sultans of Sulu.","They record how the Sultanate understood its own history."],
-["document","bates","Bates Agreement","US and Sulu leaders","August 20, 1899","Jolo, Sulu","","An agreement between the United States and the Sultanate of Sulu.","Its meaning was later disputed by both sides."],
-["document","rizal-letters","Rizal’s Letters from Dapitan","José Rizal","1892–1896","","","Letters written during his exile, including those to his friend Ferdinand Blumentritt.","They show his thoughts, science, and daily life in Mindanao."],
-// ---- Traditional arts & textiles
-["traditional","tnalak","T’nalak","T’boli weavers","Living tradition","Lake Sebu, South Cotabato","T'nalak","Abaca cloth with patterns that weavers say come to them in dreams.","It is a symbol of T’boli identity."],
-["traditional","yakan","Yakan Cloth","Yakan weavers","Living tradition","Basilan","Yakan people","Woven cloth with bold geometric patterns, made by Yakan women.","The patterns are used in clothes and home goods."],
-["traditional","malong","Malong","Maranao, Maguindanao, and Tausug weavers","Living tradition","Mindanao","Malong","A tube-shaped cloth worn as a skirt, and also used as a bag, blanket, or tent.","It is a daily-use cloth with many bright designs."],
-["traditional","pis-syabit","Pis Syabit","Tausug weavers","Living tradition","Sulu","","A square woven headcloth worn by Tausug men.","It is a mark of Tausug identity and craft."],
-["traditional","kulintang","Kulintang","Maguindanao and Maranao musicians","Living tradition","Mindanao","Kulintang","A row of eight small gongs played with two wooden sticks.","It is the main instrument in the gong ensembles of Mindanao."],
-["traditional","dagmay","Dagmay","Mandaya weavers","Living tradition","Davao Oriental","","Handwoven abaca cloth of the Mandaya people.","It is used in clothing and ceremonies."],
-// ---- Architecture & heritage
-["architecture","fort-pilar","Fort Pilar","Spanish builders","17th century","Zamboanga City","Fort Pilar","A stone fort by the sea, built by the Spanish.","It is a National Cultural Treasure (1973)."],
-["architecture","torogan","Maranao Torogan","Maranao builders","","Marawi, Lanao del Sur","Torogan","A large wooden house of Maranao nobles, with carved beams and okir designs.","Kawayan Torogan is a National Cultural Treasure (2008)."],
-["architecture","sheikh-karim","Sheikh Karim ul-Makhdum Mosque","Early Muslim builders","Traditionally dated to about 1380","Simunul, Tawi-Tawi","Sheikh Karimol Makhdum Mosque","The oldest mosque in the Philippines according to tradition.","It marks the early arrival of Islam in the islands."],
-["architecture","sunken-cemetery","Sunken Cemetery of Camiguin","Local community","1871","Catarman, Camiguin","Sunken Cemetery (Camiguin)","A cemetery that sank into the sea after a volcanic eruption in 1871.","It is a National Cultural Treasure (2016)."],
-["architecture","jasaan","Jasaan Church","Spanish-era builders","","Jasaan, Misamis Oriental","","The Immaculate Conception Church of Jasaan.","It is a National Cultural Treasure (2001)."],
-["architecture","guinsiliban","Guinsiliban Moro Watchtower","Spanish-era builders","","Guinsiliban, Camiguin","","A stone watchtower built to warn of raiding ships.","It is a National Cultural Treasure (2016)."],
-// ---- Prints & illustration
-["print","okir","Okir Designs","Maranao artisans","Living tradition","Lanao","Okir","Flowing patterns of leaves, vines, and spirals carved or painted on wood and metal.","Okir is the signature design of the Maranao."],
-["print","sarimanok","Sarimanok","Maranao artisans","Living tradition","Lanao","Sarimanok","A legendary bird with a fish in its beak, drawn in okir style.","It stands for good fortune and is a symbol of Maranao art."]
+  // PAINTINGS
+  [
+    "painting", "kiukok-fishermen", "Fishermen", "Ang Kiukok",
+    "20th century", "Various collections", "",
+    "An expressive painting of fishers working with nets and fish, rendered with Ang Kiukok’s angular modernist forms.",
+    "Ang Kiukok was born in Davao City and became a National Artist for Visual Arts.",
+    "https://media.philstar.com/photos/2019/12/22/l-3_2019-12-22_16-15-24.jpg",
+    "https://www.philstar.com/lifestyle/arts-and-culture/2019/12/23/1978994/seeing-2020-art-last-decade"
+  ],
+
+  [
+    "painting", "imao-bird-motifs", "Untitled (Bird Motifs)", "Abdulmari Asia Imao",
+    "1970", "Exhibition collection", "",
+    "A colorful modern painting featuring stylized bird forms and decorative patterns inspired by Mindanao’s sarimanok and okir traditions.",
+    "Imao was a National Artist from Sulu whose work brought Mindanaoan motifs into modern Philippine art.",
+    "https://cdn.tatlerasia.com/tatlerasia/i/2023/06/26162518-cvr_cover_1600x1314.jpg",
+    "https://www.tatlerasia.com/lifestyle/arts/national-artist-abdulmari-imao-retrospective-exhibition"
+  ],
+
+  [
+    "painting", "talaandig-soil-painting", "Talaandig Soil Painting", "Salima Waway",
+    "2019", "Mindanao Art Fair and Exhibit, Davao City", "",
+    "A soil-based painting by Talaandig artist Salima Waway that uses the canvas to tell a story about Talaandig people and identity.",
+    "It shows how natural earth pigments can carry cultural stories and visual traditions.",
+    "https://i0.wp.com/www.philippinedailymirror.com/20n/wp-content/uploads/2022/02/TalaandigTribeSalimaWaway-4.png?ssl=1&w=530",
+    "https://www.philippinedailymirror.com/talaandig-tribe-soil-painting-by-salima-waway-of-bukidnon/"
+  ],
+
+  // SCULPTURES
+  [
+    "sculpture", "the-durian", "The Durian", "Kublai Millan",
+    "2003", "Davao International Airport, Sasa, Davao City", "",
+    "A forty-foot concrete sculpture shaped like a halved durian, with six human figures placed inside in place of seeds.",
+    "The figures represent Mindanao’s Indigenous, Muslim, and Christian communities.",
+    "https://kublaiart.com/wp-content/uploads/2020/04/Airport-1.jpg.webp",
+    "https://epa.culturalcenter.gov.ph/3/82/2173/"
+  ],
+
+  [
+    "sculpture", "imao-sarimanok", "Untitled (Sarimanok)", "Abdulmari Asia Imao",
+    "1940", "Private collection", "",
+    "A brass sculpture interpreting the Maranao sarimanok through flowing forms and stylized bird figures.",
+    "It reflects Imao’s modern interpretation of Mindanao’s traditional visual motifs.",
+    "https://media.mutualart.com/Images/2018_09/07/05/053552577/cea108ce-6864-4a1c-b203-ed687ed95070_570.Jpeg",
+    "https://www.mutualart.com/Artwork/Untitled--Sarimanok-/A53D7AD95FAA8617"
+  ],
+
+  // HISTORICAL ARTIFACTS
+  [
+    "artifact", "vajralasya-agusan", "Vajralasya (Agusan Gold Figure)", "Unknown pre-colonial goldsmith",
+    "Pre-colonial period", "The Field Museum, Chicago (from Agusan)", "",
+    "A small metal figure from Agusan made with gold, copper, and silver, catalogued by the Field Museum as Vajralasya.",
+    "It demonstrates the sophisticated metalworking and artistic traditions found in early Mindanao.",
+    "https://fm-digital-assets.fieldmuseum.org/72/409/A109923c.jpg",
+    "https://philippines.fieldmuseum.org/heritage/catalogue/1010530"
+  ],
+
+  [
+    "artifact", "maitum-jar-covers", "Maitum Anthropomorphic Burial Jar Covers", "Ancient potters of Sarangani",
+    "5 BCE–370 CE", "National Museum of Anthropology, Manila", "",
+    "Human-shaped terracotta jar covers from Ayub Cave in Maitum, Sarangani, photographed in the National Museum of Anthropology.",
+    "The jars document ancient burial practices and the distinctive pottery tradition of southern Mindanao.",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Maitum_jar_covers_01.jpg/1280px-Maitum_jar_covers_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Maitum_jar_covers_01.jpg"
+  ],
+
+  // HISTORICAL PHOTOGRAPHS
+  [
+    "photo", "sultan-kiram-bodyguard", "Sultan of Sulu with His Bodyguard", "Dean Conant Worcester",
+    "1899", "Sulu", "",
+    "An archival photograph showing the Sultan of Sulu with members of his bodyguard, reproduced in Worcester’s 1899 book about the Philippine Islands.",
+    "It provides a historical visual record of the Sulu Sultanate at the end of the nineteenth century.",
+    "https://upload.wikimedia.org/wikipedia/commons/5/53/Jamalul_Kiram_II_riding_on_horseback.jpg",
+    "https://commons.wikimedia.org/wiki/File:Jamalul_Kiram_II_riding_on_horseback.jpg"
+  ],
+
+  [
+    "photo", "sultan-jamalul-azam", "Sultan Jamalul Azam of Sulu", "H. Thiriat",
+    "1879", "Sulu", "",
+    "A nineteenth-century portrait of Sultan Jamalul Azam of Sulu, reproduced from Joseph Montano’s 1886 travel book.",
+    "It preserves a visual record of Sulu leadership and dress during the late nineteenth century.",
+    "https://upload.wikimedia.org/wikipedia/commons/1/14/Sultan_Jamalul_Azam_%281879_photo%29_-_original.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sultan_Jamalul_Azam_(1879_photo)_-_original.jpg"
+  ],
+
+  // DOCUMENTS & MANUSCRIPTS
+  [
+    "document", "maradika-quran", "Maradika Qur’an of Bayang", "Saidna (scribe)",
+    "Undated", "Bayang, Lanao del Sur", "",
+    "A manuscript copy of the Qur’an associated with Bayang, Lanao del Sur. The manuscript was copied by Saidna in Palembang, Sumatra, and returned to the Philippines in 1980.",
+    "It is an important example of the Islamic manuscript tradition preserved in Mindanao.",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/%22Maradika%22_Qur%27an_of_Bayang%2C_Lanao_del_Sur.jpg/1280px-%22Maradika%22_Qur%27an_of_Bayang%2C_Lanao_del_Sur.jpg",
+    "https://commons.wikimedia.org/wiki/File:%22Maradika%22_Qur%27an_of_Bayang,_Lanao_del_Sur.jpg"
+  ],
+
+  [
+    "document", "butuan-silver-paleograph", "Butuan Silver Paleograph", "Unknown scribe",
+    "14th–15th centuries AD", "National Museum of Anthropology, Manila (found in Butuan)", "",
+    "A silver object bearing an early syllabic inscription, discovered in Butuan and now displayed at the National Museum of Anthropology.",
+    "It is evidence of early writing and record-making in the Butuan area.",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5a/Butuan_Silver_Paleograph.jpg",
+    "https://commons.wikimedia.org/wiki/File:Butuan_Silver_Paleograph.jpg"
+  ],
+
+  // PRINTS & ILLUSTRATION
+  [
+    "print", "bantugen-warrior", "Bantugën: Warrior of Bumbaran", "Ruel Garcia Enoya",
+    "2022", "Cultural Center of the Philippines Comics Grant", "",
+    "A comic-book adaptation inspired by the Maranao epic Darangen, featuring the hero Bantugën.",
+    "It brings a Mindanao oral epic into contemporary Filipino comic illustration.",
+    "https://www.adobomagazine.com/wp-content/uploads/2023/08/CCP-launches-grant-projects-insert1-1024x1024.jpg",
+    "https://www.adobomagazine.com/arts-culture/this-cinemalaya-ccp-launches-exciting-digital-projects-under-its-grant-program/"
+  ],
+
+  [
+    "print", "sasilang-ko-birdo", "Sasilang ko Birdo (Okir Design)", "Khadaffy D. Mangondato",
+    "2023", "Mindanao", "",
+    "A digitized gold-colored Maranao okir design inspired by a floral motif known as Sasilang ko Birdo.",
+    "It shows a contemporary digital interpretation of traditional Maranao decorative art.",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fb/Okir_%3B_Sasilang_ko_Birdo.png",
+    "https://commons.wikimedia.org/wiki/File:Okir_;_Sasilang_ko_Birdo.png"
+  ],
+
+  [
+    "print", "maranao-okir-feather", "Maranao Okir (Sarimanok Feather Design)", "Ryan Khadaffy",
+    "2011", "Mindanao", "",
+    "A digital three-dimensional design inspired by the feather forms of the legendary Sarimanok and the flowing lines of Maranao okir.",
+    "It illustrates how traditional Mindanao motifs continue to inspire contemporary design.",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6d/Maranao_okir_%28Sarimanok_feather_design%29.jpg",
+    "https://commons.wikimedia.org/wiki/File:Maranao_okir_(Sarimanok_feather_design).jpg"
+  ]
 ]);
