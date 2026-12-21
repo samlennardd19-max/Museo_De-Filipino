@@ -110,28 +110,6 @@ function toggleFav(id) {
 const imageCache = Object.create(null);
 const imageOwners = new Map();
 
-// Existing Luzon images stored in category folders.
-const LOCAL_IMAGE_PATHS = {
-  "spoliarium": "assets/images/luzon/paintings/Spoliarium.jpg",
-  "parisian-life": "assets/images/luzon/paintings/The_Parisian_Life.jpg",
-  "virgins": "assets/images/luzon/paintings/Las_Virgenes_Cristianas_Expuestas_Al_Populacho_(The_Christian_Virgins.jpg",
-  "bustamante": "assets/images/luzon/paintings/El_Asesinato_del_Gobernador_Fernando_Bustamante_y_su_Hijo.jpg",
-  "oblation": "assets/images/luzon/sculptures/UPOblationOr-01.jpg",
-  "people-power-monument": "assets/images/luzon/sculptures/People_Power_Monument.jpg",
-  "bulul": "assets/images/luzon/sculptures/Bulul_Ifugao_sculpture.jpg",
-  "manunggul": "assets/images/luzon/historical_Artifacts/Manunggul_Jar.jpg",
-  "callao-man": "assets/images/luzon/historical_Artifacts/callao_man.jpg",
-  "copperplate": "assets/images/luzon/historical_Artifacts/Laguna_Copperplate_Inscription.jpg",
-  "doctrina": "assets/images/luzon/documents _&_Manuscripts/Doctrina-cristiana.jpg",
-  "fili": "assets/images/luzon/documents _&_Manuscripts/El_Filibusterismo_facsimilie_cover.jpg",
-  "noli": "assets/images/luzon/documents _&_Manuscripts/Noli_Me_Tangere.jpg",
-  "declaration": "assets/images/luzon/documents _&_Manuscripts/Philippine_independence.jpg",
-  "malolos-congress": "assets/images/luzon/historical_Photographs/Sesyon ng Kongreso ng Malolos sa Simbahan ng Barasoain, Bulacan.jpg",
-  "darna": "assets/images/luzon/Prints & Illustration/Darna_2003_comics.jpg",
-  "pugad-baboy": "assets/images/luzon/Prints & Illustration/Pugad Baboy.jpg",
-  "slice-of-life": "assets/images/luzon/Prints & Illustration/Slice of Life.jpg"
-};
-
 // Remove generic words before comparing artwork titles.
 function imageWords(value) {
   const stopWords = new Set([
@@ -285,32 +263,31 @@ async function getCommonsImage(art) {
   return null;
 }
 
-// Try available sources in order.
+
+// Try available online image sources in order.
 function findImage(art) {
   if (!art) return Promise.resolve(null);
 
   if (!imageCache[art.id]) {
     imageCache[art.id] = (async () => {
-      const sources = [
-        art.imageUrl,
-        LOCAL_IMAGE_PATHS[art.id],
-        `assets/images/${encodeURIComponent(art.id)}.jpg`
-      ];
-
-      for (const source of sources) {
-        const image = await verifyImage(source, art);
-        if (image) return image;
+      // First, try the direct image URL from the artwork data.
+      if (art.imageUrl) {
+        const directImage = await verifyImage(art.imageUrl, art);
+        if (directImage) return directImage;
       }
 
+      // Next, search Wikipedia.
       const wikipedia = await getWikipediaImage(art);
       if (wikipedia) return wikipedia;
 
+      // Finally, search Wikimedia Commons.
       return await getCommonsImage(art);
     })();
   }
 
   return imageCache[art.id];
 }
+
 
 function picture(art) {
   return `

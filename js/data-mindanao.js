@@ -1,4 +1,3 @@
-
 addArt("mindanao", [
   // PAINTINGS
   [
